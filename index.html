@@ -1,0 +1,544 @@
+<!-- Hello to who ever reading this, although my grades a projects look great! 
+The actual grades, projects, awards and certs are not true
+It was too depressing to to put my actual achievements in there 
+Some of the stuff is true
+-->
+
+
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <!-- Lab 1 viewport yoke-->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of Connor Kregel – Computing student specialising in UX and data visualisation.">
+  <title>Connor Kregel | Portfolio</title>
+
+  <!-- Bootstrap CSS first doing this because i cant use boostrap templates -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+
+  <!-- bootstrap bundle and link for javascript stuff -->
+  <script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+
+<!--  menu link for the section on screen-->
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -55%" tabindex="0">
+
+  <a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+
+  <!-- nav -->
+  <nav class="navbar navbar-expand-lg site-nav sticky-top" aria-label="Primary navigation">
+    <div class="container">
+      <a class="navbar-brand" href="#home">Connor Kregels CV<span class="brand-dot">.</span></a>
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainMenu"
+              aria-controls="mainMenu" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center" id="mainNav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#achievements">Achievements</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-2">
+            <!-- JS feature: light / dark theme toggle (my own JavaScript) -->
+            <button class="btn btn-sm btn-outline-secondary theme-toggle" id="themeToggle"
+                    type="button" aria-label="Switch to dark theme">
+              <i class="bi bi-moon-stars" aria-hidden="true"></i>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- hero grid thing -->
+    <section class="home-hero" id="home">
+      <div class="container">
+        <div class="row align-items-center hero-row">
+          <div class="col-lg-7 py-5 pe-lg-5 order-2 order-lg-1">
+            <p class="eyebrow">BSc (Hons) Computing with Machine Learning  · Final Year</p>
+            <h1>Hi, this website is done by me! Connor Kregel </h1>
+            <p class="lead hero-lead">
+              this is my online Portfolio and also Data Visualisation Assignment
+            </p>
+            <p class="hero-sub">
+              Final-year student in computing with Maching learning 
+            </p>
+            <div class="d-flex gap-3 flex-wrap">
+              <a class="btn btn-accent btn-lg" href="#projects">View my projects</a>
+
+              <!-- WORK FOR GOD SAKE-->
+              <!--  button that opens a modal with my contact information -->
+              <button class="btn btn-outline-dark btn-lg" type="button"
+                      data-bs-toggle="modal" data-bs-target="#contactModal">
+                <i class="bi bi-person-lines-fill me-1" aria-hidden="true"></i> Contact card
+              </button>
+
+            </div>
+          </div>
+          <div class="col-lg-5 text-center order-1 order-lg-2 pt-4 pt-lg-0">
+            <img src="assets/photo.png" class="img-fluid hero-photo"
+                 width="360" height="360"
+                 alt="Portrait of Connor Kregel">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- about me -->
+    <section class="section-pad" id="about">
+      <div class="container">
+        <h2 class="section-title">About me</h2>
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-7">
+            <p class="lead">
+              I'm a final-year computing student who has learned to turn messy data and complicated tasks
+              into interfaces that feel simple and help bring a design that feels easy to use
+            </p>
+            <p>
+              During my degree I've worked on team projects, have done work placement as a Network Engineer and have done personal side projects.
+              I usually do a rough sketch on of my overall website layout then I test with real people (thanks to my unwilling family for volunteering as tributes),
+              then building responsive front ends with HTML, CSS, JavaScript and Bootstrap.
+            </p>
+            <p>
+              Outside of code read books, play video games like Witcher 3, cyberpunk 2077 and Baldurs Gate 3 . And go for runs
+            </p>
+            <a class="btn btn-outline-dark" href="#contact">Let's talk</a>
+          </div>
+
+
+          <div class="col-lg-5">
+            <ul class="list-group about-facts">
+              <li class="list-group-item active" aria-current="true">Quick facts</li>
+              <li class="list-group-item"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Based in Dublin, Ireland</li>
+              <li class="list-group-item"><i class="bi bi-mortarboard me-2" aria-hidden="true"></i>BSc (Hons) Computing, Year 4</li>
+              <li class="list-group-item"><i class="bi bi-briefcase me-2" aria-hidden="true"></i>Computing with Machine Learning</li>
+              <li class="list-group-item"><i class="bi bi-translate me-2" aria-hidden="true"></i>Dutch (native), English (native)</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- three-column feature section -->
+        <div class="row g-4 mt-4">
+          <div class="col-md-4">
+            <article class="feature-tile h-100">
+              <i class="bi bi-people tile-icon" aria-hidden="true"></i>
+              <h3>User first</h3>
+              <p>I research and test with users before I write code, so designs solve real problems.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="feature-tile h-100">
+              <i class="bi bi-bar-chart-line tile-icon" aria-hidden="true"></i>
+              <h3>Data that reads clearly</h3>
+              <p>I turn numbers into charts and dashboards people can understand at a glance.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="feature-tile h-100">
+              <i class="bi bi-phone tile-icon" aria-hidden="true"></i>
+              <h3>Responsiveness by default</h3>
+              <p>Everything I build is tested on phones, tablet and desktop before goes live.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  
+    <!-- PROJECTS  -->
+    <section class="section-pad" id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-intro">A selection of my 2nd, 3rd and 4th year projects. Filter by year.</p>
+
+        <div class="mb-4">
+  <div class="btn-group flex-wrap" role="group" aria-label="Filter projects by year">
+    <button class="btn btn-dark active" type="button" data-filter="all">All</button>
+    <button class="btn btn-outline-dark" type="button" data-filter="2">Year 2</button>
+    <button class="btn btn-outline-dark" type="button" data-filter="3">Year 3</button>
+    <button class="btn btn-outline-dark" type="button" data-filter="4">Year 4</button>
+  </div>
+</div>
+        <p id="resultCount" class="result-count" role="status" aria-live="polite"></p>
+
+        <div class="row g-4" id="projectGrid">
+
+          <div class="col-md-6 col-xl-4 project-item" data-year="2">
+            <article class="project-card h-100">
+              <div class="project-image"><img src="assets/project-library.svg" alt="Illustration of a library booking dashboard" width="600" height="360"></div>
+              <div class="project-body">
+                <span class="badge text-bg-primary mb-2">Year 2</span>
+                <h3>Library Booking System</h3>
+                <p>Desktop app for booking study rooms, built in a team of four.</p>
+                <p class="tech-tags"><span>Java</span><span>MySQL</span></p>
+                <button class="btn btn-outline-dark detail-button" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Library Booking System"
+                        data-year="Year 2 · Team project (4 people)"
+                        data-description="A Java desktop application that lets students book study rooms. I designed the database schema and built the booking calendar view. We ran two rounds of usability testing with classmates and cut the steps needed to book a room from 7 to 4."
+                        data-tech="Java, Swing, MySQL, Git"
+                        data-image="assets/project-library.svg">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 project-item" data-year="2">
+            <article class="project-card h-100">
+              <div class="project-image"><img src="assets/project-web.svg" alt="Illustration of a responsive website on three devices" width="600" height="360"></div>
+              <div class="project-body">
+                <span class="badge text-bg-secondary mb-2">Year 2</span>
+                <h3>Responsive Club Website</h3>
+                <p>A website for a local sports club, built from scratch.</p>
+                <p class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></p>
+                <button class="btn btn-outline-dark detail-button" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Responsive Club Website"
+                        data-year="Year 2 · Individual project"
+                        data-description="A responsive website for a local football club with fixtures, a photo gallery and a membership form. I interviewed two committee members to find out what visitors look for most, then put fixtures on the home page."
+                        data-tech="HTML5, CSS3, JavaScript"
+                        data-image="assets/project-web.svg">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 project-item" data-year="3">
+            <article class="project-card h-100">
+              <div class="project-image"><img src="assets/project-mobile.svg" alt="Illustration of a fitness app on a phone" width="600" height="360"></div>
+              <div class="project-body">
+                <span class="badge text-bg-primary mb-2">Year 3</span>
+                <h3>Whole seller website</h3>
+                <p>Web app that tracks for wholesellers.</p>
+                
+                <button class="btn btn-outline-dark detail-button" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="StepUp Fitness App"
+                        data-year="Year 3 · Individual project"
+                        data-description="An Android app that tracks daily steps, sets weekly goals and shows progress with simple charts. I prototyped it in Figma, tested the onboarding flow with five users and simplified the goal screen based on their feedback."
+                        data-tech="Kotlin, Android Studio, Firebase, Figma"
+                        data-image="assets/project-mobile.svg">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 project-item" data-year="3">
+            <article class="project-card h-100">
+              <div class="project-image"><img src="assets/project-ux.svg" alt="Illustration of wireframes and sticky notes" width="600" height="360"></div>
+              <div class="project-body">
+                <span class="badge text-bg-primary mb-2">Year 3</span>
+                <h3>Student Portal Redesign</h3>
+                <p>UX research and redesign of a college student portal.</p>
+                <p class="tech-tags"><span>User testing</span></p>
+                <button class="btn btn-outline-dark detail-button" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Student Portal Redesign"
+                        data-year="Year 3 · UX Research Methods"
+                        data-description="I surveyed 40 students, ran card sorting and built a clickable Figma prototype of a simpler student portal. In testing, students found their timetable in half the time compared with the original portal."
+                        data-tech="Figma, Google Forms, card sorting, usability testing"
+                        data-image="assets/project-ux.svg">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 project-item" data-year="4">
+            <article class="project-card h-100">
+              <div class="project-image"><img src="assets/project-dashboard.svg" alt="Illustration of a data dashboard with charts" width="600" height="360"></div>
+              <div class="project-body">
+                <span class="badge text-bg-primary mb-2">Year 4</span>
+                <h3>Irish Transport Dashboard</h3>
+                <p>Interactive dashboard of public transport open data.</p>
+                <p class="tech-tags"><span>JavaScript</span><span>Chart.js</span><span>Bootstrap</span></p>
+                <button class="btn btn-outline-dark detail-button" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Irish Transport Dashboard"
+                        data-year="Year 4 · Data Visualisation – UX"
+                        data-description="An interactive dashboard that visualises Irish public transport open data. Users can filter by county and month. I applied visual hierarchy and colour-blind-safe palettes covered in class."
+                        data-tech="JavaScript, Chart.js, Bootstrap 5, open data"
+                        data-image="assets/project-dashboard.svg">View details</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-xl-4 project-item" data-year="4">
+            <article class="project-card h-100">
+              <div class="project-image"><img src="assets/project-fyp.svg" alt="Illustration of a recommendation web app" width="600" height="360"></div>
+              <div class="project-body">
+                <span class="badge text-bg-primary mb-2">Year 4</span>
+                <h3>Final Year Project: Estimate forcast range using machine learning techniques</h3>
+                <p>Seeing if using latest machine learning models can be a better predicter than standard linear agression</p>
+                <p class="tech-tags"><span>Python</span><span>ML</span></p>
+                <button class="btn btn-outline-dark detail-button" type="button"
+                        data-bs-toggle="modal" data-bs-target="#projectModal"
+                        data-title="Final Year Project: StudyMatch"
+                        data-year="Year 4 · Final Year Project (in progress)"
+                        data-description="Seeing if using latest machine learning models can be a better predicter than standard linear agression"
+                        data-tech="Python, Flask, scikit-learn, Bootstrap 5"
+                        data-image="assets/project-fyp.svg">View details</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--  Skills -->
+    <section class="section-pad section-alt" id="skills">
+  <div class="container">
+    <h2 class="section-title">Skills</h2>
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <article class="feature-tile h-100">
+          <h3>Front-end</h3>
+          <ul class="skill-list">
+            <li>HTML &amp; CSS</li>
+            <li>JavaScript</li>
+            <li>Bootstrap 5</li>
+            <li>Responsive design</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="feature-tile h-100">
+          <h3>Programming &amp; data</h3>
+          <ul class="skill-list">
+            <li>Java / Kotlin</li>
+            <li>Python</li>
+            <li>SQL &amp; MySQL</li>
+            <li>Data visualisation</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-md-4">
+        <article class="feature-tile h-100">
+          <h3>Design &amp; UX</h3>
+          <ul class="skill-list">
+            <li>Usability testing</li>
+            <li>User research</li>
+            <li>Accessibility</li>
+          </ul>
+        </article>
+      </div>
+
+    </div>
+
+    <h3 class="h5 mt-5 mb-3">Soft skills</h3>
+    <div class="d-flex flex-wrap gap-2 soft-skills">
+      <span class="badge rounded-pill">Teamwork</span>
+      <span class="badge rounded-pill">Communication</span>
+      <span class="badge rounded-pill">Problem solving</span>
+      <span class="badge rounded-pill">Time management</span>
+      <span class="badge rounded-pill">Presenting</span>
+    </div>
+  </div>
+</section>
+
+    <!-- achievements using yoke carousel -->
+    <section class="section-pad" id="achievements">
+      <div class="container">
+        <h2 class="section-title">Achievements</h2>
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-7">
+            <div id="achievementCarousel" class="carousel slide" aria-label="Achievements">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#achievementCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#achievementCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#achievementCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+              </div>
+              <div class="carousel-inner rounded-4">
+                <div class="carousel-item active">
+                  <img src="assets/award-hackathon.svg" class="d-block w-100" alt="Trophy illustration for a hackathon award" width="800" height="450">
+                  <div class="carousel-caption">
+                    <h3>Public speaking Winner</h3>
+                    <p>In 2019 won a public speaking competition</p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/award-dean.svg" class="d-block w-100" alt="Certificate illustration for the Dean's list" width="800" height="450">
+                  <div class="carousel-caption">
+                    <h3>Built A TCP client & host </h3>
+                    <p>Coded a TCP client and host to send data packets </p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img src="assets/award-cert.svg" class="d-block w-100" alt="Badge illustration for a UX certificate" width="800" height="450">
+                  <div class="carousel-caption">
+                    <h3>CCNA</h3>
+                    <p>Got funded by my n </p>
+                  </div>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#achievementCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#achievementCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <h3 class="h5">Experience highlights</h3>
+            <ul class="timeline">
+              <li><span class="timeline-date">2026</span><strong>Network Engineer</strong>, Asiera – six-month work placement.</li>
+              <li><span class="timeline-date">2025</span><strong>Highest Grades </strong> in discrete math among all 90 students.</li>
+              <li><span class="timeline-date">2024</span>temp</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--contact bit. list groups, grid + form -->
+    <section class="section-pad section-alt" id="contact">
+      <div class="container">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-7">
+            <div class="form-panel">
+              <h2 class="section-title">Contact me</h2>
+              <p>Fields marked * are required.</p>
+
+              <!-- my JS uses the validity API instead -->
+              <form id="contactForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label" for="fullName">Full name *</label>
+                    <input class="form-control" id="fullName" name="fullName" type="text" minlength="2" autocomplete="name" required>
+                    <div class="invalid-feedback">Enter at least 2 characters.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Email *</label>
+                    <input class="form-control" id="email" name="email" type="email" autocomplete="email" required>
+                    <div class="invalid-feedback">Enter a valid email.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="subject">Subject *</label>
+                    <select class="form-select" id="subject" name="subject" required>
+                      <option selected disabled value="">Choose...</option>
+                      <option>Graduate job opportunity</option>
+                      <option>Internship / placement</option>
+                      <option>Freelance project</option>
+                      <option>General question</option>
+                    </select>
+                    <div class="invalid-feedback">Choose a subject.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="message">Message *</label>
+                    <textarea class="form-control" id="message" name="message" rows="5" minlength="10" maxlength="500" required></textarea>
+                    <div class="d-flex justify-content-between">
+                      <div class="invalid-feedback">Write at least 10 characters.</div>
+                      <!-- JS: live character counter -->
+                      <small class="text-body-secondary ms-auto" id="charCount" aria-live="polite">0 / 500</small>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-check">
+                      <input class="form-check-input" type="checkbox" id="consent" name="consent" required>
+                      <label class="form-check-label" for="consent">I agree that my details may be used to reply to this message. *</label>
+                      <div class="invalid-feedback">Please tick this box to continue.</div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit" class="btn btn-accent btn-lg">Send message</button>
+                  </div>
+                </div>
+              </form>
+              <div id="formSuccess" class="alert alert-success d-none mt-4" role="status" tabindex="-1"></div>
+            </div>
+          </div>
+
+          <aside class="col-lg-5">
+            <h2 class="h4 mb-3">Other ways to connect</h2>
+            <ul class="list-group mb-3">
+              <li class="list-group-item active" aria-current="true">Email</li>
+              <li class="list-group-item"><i class="bi bi-envelope me-2" aria-hidden="true"></i><a href="mailto:connorkregel@gmail.com">connorkregel@gmail.com</a></li>
+            </ul>
+            <ul class="list-group mb-3">
+              <li class="list-group-item active" aria-current="true">Phone</li>
+              <li class="list-group-item"><i class="bi bi-telephone me-2" aria-hidden="true"></i><a href="tel:+353871112222">086 111 2222</a></li>
+            </ul>
+            <ul class="list-group mb-3">
+              <li class="list-group-item active" aria-current="true">Location</li>
+              <li class="list-group-item"><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Dublin, Ireland</li>
+            </ul>
+            <div class="d-flex gap-2 flex-wrap social-links">
+              <a class="btn btn-outline-dark" href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a class="btn btn-outline-dark" href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>
+              <button class="btn btn-accent" type="button" data-bs-toggle="modal" data-bs-target="#contactModal">
+                <i class="bi bi-person-vcard me-1" aria-hidden="true"></i> Open contact card
+              </button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0">&copy; <span id="year"></span> Connor Kregel. Built with Bootstrap 5.</p>
+      <a href="#home" class="footer-top">Back to top <i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+    </div>
+  </footer>
+
+  <!-- Back-to-top button-->
+  <a href="#home" id="backToTop" class="back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+
+  <!-- modals -->
+
+  <!--  modal dialog with my contact information -->
+  <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content p-4 text-center">
+        <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+        <img src="assets/photo.png" class="contact-avatar mx-auto" width="110" height="110" alt="">
+        <h2 class="h4 mt-3" id="contactModalTitle">Connor Kregel</h2>
+        <p class="text-body-secondary">Final-year Computing student ·</p>
+        <ul class="list-unstyled text-start contact-card-list mx-auto">
+          <li><i class="bi bi-envelope me-2" aria-hidden="true"></i><span id="modalEmail">connorkregel@gmail.com</span></li>
+          <li><i class="bi bi-telephone me-2" aria-hidden="true"></i>086 111 2222</li>
+          <li><i class="bi bi-geo-alt me-2" aria-hidden="true"></i>Dublin, Ireland</li>
+        </ul>
+        <div class="d-flex gap-2 justify-content-center flex-wrap">
+          <!-- script feature to copy email to clipboard -->
+          <button class="btn btn-outline-dark" type="button" id="copyEmail">
+            <i class="bi bi-clipboard me-1" aria-hidden="true"></i> Copy email
+          </button>
+          <a class="btn btn-accent" href="mailto:connorkregel123@gmail.com">Send email</a>
+        </div>
+        <p class="small mt-3 mb-0" id="copyStatus" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+
+  <!--  one reusable project modal -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content p-4">
+        <button type="button" class="btn-close ms-auto" data-bs-dismiss="modal" aria-label="Close"></button>
+        <img id="projectModalImage" class="img-fluid rounded-3" alt="">
+        <h2 class="h4 mt-3" id="projectModalTitle"></h2>
+        <p class="text-body-secondary mb-2" id="projectModalYear"></p>
+        <p id="projectModalDescription"></p>
+        <p class="mb-0"><strong>Tools used:</strong> <span id="projectModalTech"></span></p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
